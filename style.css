@@ -1,0 +1,303 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f8f2;
+    color: #5a392d;
+    margin: 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+    border-radius: 12px;
+}
+
+.container img {
+    width: 400px;
+    height: 150px;
+    object-fit: contain;
+}
+h1, h2 {
+    color: #417583;
+}
+
+.rodape {
+    color: #ec995b;
+}
+
+.subtitulo {
+    color: #ec995b;
+}
+
+.formulario {
+    background: #417583;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.formulario h2 {
+    color: #ec995b ;
+}
+
+label {
+    color: #f8f8f2;
+    text-align: left;
+    display: block;
+    margin: 15px 0 5px;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border-radius: 5px;
+}
+
+input, select {
+    background: #f8f8f2;
+    color: #417583;
+    border: 2px solid #417583;
+}
+
+button {
+    margin-top: 20px;
+    background: #ec995b;
+    border: none;
+    font-family: "Cloud Soft";
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #efae7c;
+}
+
+/* Tabela styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+th, td {
+    color: #eee;
+    padding: 10px 5px;
+    border-bottom: 1px solid #444;
+    text-align: left;
+}
+
+th {
+    color: #fefffe;
+}
+
+.botao {
+    display: block;
+    margin-top: 20px;
+    padding: 12px;
+    background: #39ff88;
+    color: #10121a;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+
+
+
+/* =========================================================
+   ESTILO EXCLUSIVO PARA A PÁGINA CADASTRAR_PET.HTML
+   ========================================================= */
+
+body.pagina-pet {
+    background: #417583;
+    color: #417583;
+}
+
+body.pagina-pet .container {
+    max-width: 700px;
+    padding: 35px 40px;
+    background: #f8f8f2;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+body.pagina-pet h1, 
+body.pagina-pet h2 {
+    color: #ec995b;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+body.pagina-pet .subtitulo, 
+body.pagina-pet .rodape {
+    color: #ec995b;
+}
+
+body.pagina-pet .formulario {
+    background: transparent;
+    padding: 0;
+}
+
+body.pagina-pet .formulario h2 {
+    color: #ec995b;
+}
+
+body.pagina-pet label {
+    color: #417583;
+    font-weight: bold;
+    font-size: 14px;
+    margin: 18px 0 6px;
+}
+
+body.pagina-pet input, 
+body.pagina-pet select, 
+body.pagina-pet button {
+    padding: 11px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+body.pagina-pet input, 
+body.pagina-pet select {
+    background: #ffffff;
+    color: #333333;
+    border: 1px solid #dcdcdc;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+body.pagina-pet input:focus, 
+body.pagina-pet select:focus {
+    border: 1px solid #4caf50;
+}
+
+body.pagina-pet button {
+    margin-top: 25px;
+    background: #ec995b;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+body.pagina-pet button:hover {
+    background: #ee771d;
+}
+
+
+/* =========================================================
+   AJUSTES DA TABELA E FOTOS (PAGINA-PET)
+   ========================================================= */
+
+/* Aumenta um pouco a largura do cartão branco para a tabela caber inteira sem vazar */
+body.pagina-pet .container {
+    max-width: 850px;
+}
+
+/* Muda as letras brancas do cabeçalho da tabela (ID, Foto, Nome...) para azul petróleo */
+body.pagina-pet th {
+    color: #417583;
+    font-weight: bold;
+    border-bottom: 2px solid #417583;
+    padding: 10px 8px;
+}
+
+body.pagina-pet td {
+    color: #333333;
+    padding: 10px 8px;
+    border-bottom: 1px solid #dcdcdc;
+    vertical-align: middle;
+}
+
+/* Padroniza as fotos dos pets dentro da tabela para ficarem pequenas */
+body.pagina-pet td img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Deixa os links "Editar | Excluir" com a cor do site e alinhados */
+body.pagina-pet td a {
+    color: #417583;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+body.pagina-pet td a:hover {
+    color: #ec995b;
+    text-decoration: underline;
+}
+
+/* Estiliza o link "Limpar" */
+body.pagina-pet form a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #417583;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Muda o botão "Voltar" de verde-neon para azul petróleo */
+body.pagina-pet .botao {
+    background: #417583;
+    color: #f8f8f2;
+    border-radius: 6px;
+}
+
+body.pagina-pet .botao:hover {
+    background: #335d68;
+}
+
+/* =========================================================
+   BOTÕES DE AÇÃO NA TABELA (EDITAR / EXCLUIR) E LINK LIMPAR
+   ========================================================= */
+
+/* Transforma os links dentro da tabela em botões pequenos */
+.formulario td a {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #ffffff;
+    transition: 0.2s;
+}
+
+/* Primeiro link (Editar) -> Laranja combinando com o site */
+.formulario td a:first-child {
+    background-color: #ec995b;
+    margin-right: 4px;
+}
+
+.formulario td a:first-child:hover {
+    background-color: #efae7c;
+}
+
+/* Último link (Excluir) -> Vermelho suave para destacar exclusão */
+.formulario td a:last-child {
+    background-color: #d9534f;
+    margin-left: 4px;
+}
+
+.formulario td a:last-child:hover {
+    background-color: #c9302c;
+}
+
+/* Deixa o link "Limpar" branco/creme e discreto abaixo do botão Pesquisar */
+.formulario form a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #f8f8f2;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    opacity: 0.85;
+}
+
+.formulario form a:hover {
+    opacity: 1;
+    text-decoration: underline;
+}
